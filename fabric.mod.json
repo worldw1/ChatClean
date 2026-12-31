@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "chatclean",
+  "version": "1.0.0",
+  "name": "ChatClean",
+  "description": "Timestamp chat and stack consecutive identical unsigned messages. Signed messages stay separate.",
+  "authors": [
+    "worldw1"
+  ],
+  "environment": "client",
+  "license": "All Rights Reserved",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "client": [
+      "dev.worldw1.chatclean.ChatClean"
+    ]
+  },
+  "contact": {
+    "sources": "https://github.com/worldw1/ChatClean"
+  },
+  "mixins": [
+    "chatclean.mixins.json"
+  ],
+  "icon": "icon.png"
+}
