@@ -46,7 +46,7 @@ public abstract class Hook {
         ChatClean.num("timestamps", 1) > 0
             ? "["
                 + java.time.LocalTime.now()
-                    .format(java.time.format.DateTimeFormatter.ofPattern("HH:mm"))
+                    .format(java.time.format.DateTimeFormatter.ofPattern(ChatClean.num("seconds",0)==1?"HH:mm:ss":"HH:mm"))
                 + "] "
             : "";
     return cleanLast =
