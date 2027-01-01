@@ -1,0 +1,22 @@
+name: Report a ChatClean problem
+description: Share a reproducible problem with ChatClean
+title: "[ChatClean] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Minecraft, loader, Java and ChatClean versions
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and expected result
+      description: Include whether you can reproduce with default settings.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Actual result and relevant log lines
+      description: Remove credentials, webhook URLs, player identifiers and private paths.
